@@ -54,7 +54,7 @@ export default function Hero() {
                 </a>
                 <a
                   href="/resume.pdf"
-                  download
+                  download="Vidhi Vats - Backend Engineer Resume.pdf"
                   className="resume-menu-item"
                   onClick={() => setResumeMenuOpen(false)}
                 >
