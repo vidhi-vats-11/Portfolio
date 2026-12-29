@@ -52,7 +52,7 @@ export default function Contact() {
             </div>
             <div className="info-item">
               <strong>Location:</strong>
-              <p>Delhi NCR, India</p>
+              <p>Bengaluru, India</p>
             </div>
             <div className="social-links">
               <a href="https://github.com/vidhi-vats-11" target="_blank" rel="noopener noreferrer" className="social-link">GitHub</a>
