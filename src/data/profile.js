@@ -1,7 +1,7 @@
 const profile = {
   name: 'Vidhi Vats',
   title: 'Software Development Engineer | Backend & Full-Stack | AI-Powered Systems',
-  location: 'Meerut, Uttar Pradesh, India',
+  location: 'Delhi NCR, India',
   email: 'vidhii.vats@gmail.com',
   phone: '+91 9906843553',
   github: 'https://github.com/vidhi-vats-11',
@@ -35,10 +35,10 @@ const profile = {
   ],
   projects: [
     {
-      title: 'GenAI RAG Document Assistant',
-      stack: 'Python, LangChain, OpenAI, Vector Stores, Docker, CI/CD, Firebase',
+      title: 'RAG Document Chatbot (personal project, Oct–Nov 2026)',
+      stack: 'Python, FastAPI, PostgreSQL + pgvector, ChromaDB, Sentence Transformers, ONNX Runtime, Tesseract OCR, Gemini API, Docker, Vercel',
       description:
-        'A Retrieval-Augmented Generation chatbot answering natural-language questions over a custom document corpus, with a chunking + embeddings ingestion pipeline, context-aware low-hallucination answers with source citations, and Dockerized CI/CD deployment on Firebase.'
+        'A chatbot that answers questions only from uploaded PDFs, scans, photos and Word files, with file-and-page citations. Two-stage retrieval (top 20 by vector search, re-ranked by a cross-encoder to the best 5), a semantic answer cache (~0.02 s for repeated questions, no AI call), ONNX Runtime instead of PyTorch (install ~1.5 GB to ~0.5 GB), Neon Postgres + pgvector for serverless storage, and 174 pytest tests. Live at https://vidhi-rag-document-chatbot.vercel.app'
     },
     {
       title: 'Real-Time Monitoring Dashboard',
@@ -62,7 +62,7 @@ const profile = {
     {
       degree: 'B.Tech, Electrical Engineering',
       institution: 'Shri Mata Vaishno Devi University',
-      period: 'Jul 2021 – May 2025'
+      period: 'Aug 2021 – May 2025'
     }
   ],
   certifications: [
@@ -103,7 +103,7 @@ const profile = {
     graduation: {
       degree: 'B.Tech, Electrical Engineering',
       institution: 'Shri Mata Vaishno Devi University',
-      period: 'Jul 2021 – May 2025',
+      period: 'Aug 2021 – May 2025',
       email: '21bee079@smvdu.ac.in'
     },
     postGraduation: {

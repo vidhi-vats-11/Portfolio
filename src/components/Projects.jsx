@@ -11,17 +11,18 @@ const projects = [
     live: 'https://thriftvaultstore.vercel.app'
   },
   {
+    id: 3,
+    title: 'RAG Document Chatbot — Answers From Your Own Documents',
+    description: 'A FastAPI service that answers questions only from uploaded PDFs, scans, photos and Word files, citing the file name and page for every answer — and saying so when the documents don\'t cover the question. Text is extracted with PyMuPDF, Tesseract OCR and python-docx; vector search returns the top 20 chunks, a cross-encoder re-ranks them and the best 5 go to Gemini. A semantic answer cache serves repeated questions in ~0.02 s with no AI call, switching PyTorch for ONNX Runtime cut the install from ~1.5 GB to ~0.5 GB, and storage moved to Neon Postgres + pgvector so uploads survive across serverless instances. Covered by 174 pytest tests using a fake LLM.',
+    tags: ['Python', 'FastAPI', 'pgvector', 'Sentence Transformers', 'ONNX Runtime', 'Tesseract OCR', 'Gemini', 'Vercel'],
+    link: 'https://github.com/vidhi-vats-11/rag-document-chatbot',
+    live: 'https://vidhi-rag-document-chatbot.vercel.app'
+  },
+  {
     id: 2,
     title: 'Real-Time Monitoring Dashboard',
     description: 'Built an enterprise-grade real-time monitoring dashboard in React.js for a 12-node distributed sensor network. Designed scalable backend services with Django + MongoDB to ingest and process high-frequency data streams. Introduced Redis caching and a RabbitMQ message queue to decouple ingestion from processing, and delivered live updates over WebSockets. Deployed on GCP with Docker.',
     tags: ['React.js', 'Django', 'MongoDB', 'Redis', 'RabbitMQ', 'GCP', 'Docker', 'WebSocket'],
-    note: 'Built during my internship at Data Sailors — source code is proprietary.'
-  },
-  {
-    id: 3,
-    title: 'GenAI RAG Document Assistant',
-    description: 'Built a Retrieval-Augmented Generation assistant answering natural-language questions over an internal document corpus. Designed the ingestion pipeline that chunks documents, generates embeddings and indexes them in a vector store for fast semantic retrieval, with source citations to keep answers grounded. Containerized with Docker and automated build and deploy through GitHub Actions.',
-    tags: ['Python', 'LangChain', 'OpenAI', 'Vector Stores', 'Docker', 'CI/CD'],
     note: 'Built during my internship at Data Sailors — source code is proprietary.'
   },
   {

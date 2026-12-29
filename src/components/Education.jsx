@@ -18,7 +18,7 @@ const education = [
     id: 2,
     degree: 'B.Tech, Electrical Engineering',
     institution: 'Shri Mata Vaishno Devi University',
-    period: 'Jul 2021 – May 2025',
+    period: 'Aug 2021 – May 2025',
     status: 'Completed',
     details: 'Undergraduate degree in Electrical Engineering with coursework in software development and system design.',
     logo: smvduLogo,
