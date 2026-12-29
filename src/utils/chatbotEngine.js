@@ -154,7 +154,7 @@ const topics = [
     id: 'contact',
     keywords: ['contact', 'email', 'phone', 'reach', 'hire', 'connect', 'linkedin', 'github', 'number'],
     respond: () =>
-      `You can reach her at:\n• Email: ${profile.email}\n• LinkedIn: ${profile.linkedin}`
+      `You can reach her at:\n• Email: ${profile.email}\n• LinkedIn: ${profile.linkedin}\n• GitHub: ${profile.github}\n• LeetCode: ${profile.leetcode}`
   },
   {
     id: 'location',
