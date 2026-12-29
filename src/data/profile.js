@@ -6,6 +6,7 @@ const profile = {
   phone: '+91 9906843553',
   github: 'https://github.com/vidhi-vats-11',
   linkedin: 'https://linkedin.com/in/vidhivats-',
+  leetcode: 'https://leetcode.com/u/vidhiivats/',
   summary:
     "Vidhi is a Software Development Engineer skilled in building scalable, real-time distributed systems with React, Django, and Node.js on GCP. She has hands-on experience with high-throughput data pipelines using Redis and RabbitMQ, and AI-powered applications built on LangChain, RAG, and vector search. She's focused on clean backend architecture and shipping reliable products.",
   skills: {

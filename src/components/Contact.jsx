@@ -57,6 +57,7 @@ export default function Contact() {
             <div className="social-links">
               <a href="https://github.com/vidhi-vats-11" target="_blank" rel="noopener noreferrer" className="social-link">GitHub</a>
               <a href="https://linkedin.com/in/vidhivats-" target="_blank" rel="noopener noreferrer" className="social-link">LinkedIn</a>
+              <a href="https://leetcode.com/u/vidhiivats/" target="_blank" rel="noopener noreferrer" className="social-link">LeetCode</a>
             </div>
           </Reveal>
 
